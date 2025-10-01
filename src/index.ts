@@ -1,6 +1,7 @@
 import "reflect-metadata";
 import { container } from "tsyringe";
 import { NotificationService } from "./services/NotificationService";
+import "./registry";
 
 
 async function main() {
